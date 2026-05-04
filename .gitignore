@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.pdf
+*.pptx
+BTP_Presentation_Script.md
+BTP_Report.md
+generate_pdf.py
+generate_pptx.py
+get_stats.py
+.DS_Store
+Thumbs.db
